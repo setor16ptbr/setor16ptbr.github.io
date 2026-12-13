@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://setor16ptbr.github.io/sitemap.xml
