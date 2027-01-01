@@ -184,7 +184,10 @@ a.moldura:hover { border-color: var(--text); }
 .rodape-texto p { font-size: 14px; line-height: 22px; color: var(--text-muted); }
 .rodape-links { display: flex; flex-direction: column; align-items: flex-end; gap: 8px; flex: none; }
 .rodape-links a { text-decoration: underline; }
-.rodape-redes { display: flex; gap: 16px; flex-wrap: wrap; }
+.rodape-redes { display: flex; align-items: center; gap: 8px 16px; flex-wrap: wrap; }
+.rodape-redes .redes { display: flex; margin-left: -12px; }
+.rodape-redes .redes a { display: inline-flex; padding: 12px; color: var(--text-muted); transition: color var(--t); }
+.rodape-redes .redes a:hover { color: var(--text); }
 
 /* seção Fire Emblem */
 .serie { display: grid; grid-template-columns: 5fr 7fr; margin-bottom: 24px; background: var(--surface); border: 1px solid var(--border-strong); border-radius: var(--r-md); overflow: hidden; text-decoration: none; transition: border-color var(--t); }
