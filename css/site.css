@@ -54,6 +54,8 @@ p { margin: 0; text-wrap: pretty; }
 .topo nav a { color: var(--text-muted); text-decoration: none; white-space: nowrap; transition: color var(--t); }
 .topo nav a:hover { color: var(--text); }
 .topo nav a[aria-current="page"] { color: var(--text); }
+.topo .redes { display: flex; align-items: center; gap: 8px; }
+.topo .redes a { display: inline-flex; padding: 4px; }
 .s16-logo { display: inline-block; line-height: 0; }
 .s16-logo svg { height: 100%; width: auto; display: block; overflow: visible; }
 
@@ -228,7 +230,7 @@ a.moldura:hover { border-color: var(--text); }
   h1 { font-size: 28px; line-height: 34px; }
   h1.display { font-size: 36px; line-height: 1.08; letter-spacing: -0.01em; }
   .topo nav { gap: 16px; font-size: 13px; }
-  .topo .nav-gh, .topo .nav-fb { display: none; }
+  .topo .nav-gh { display: none; }
   .botoes { flex-direction: column; align-items: stretch; }
   .botao { width: 100%; white-space: normal; text-align: center; }
   .colunas--3, .colunas--4 { grid-template-columns: 1fr; padding-top: 8px; row-gap: 0; }
@@ -255,6 +257,9 @@ a.moldura:hover { border-color: var(--text); }
   .pixelado { width: var(--wm); }
   .painel--nativo { padding: 8px; gap: 12px; }
 }
+
+/* no celular não cabem os ícones das redes */
+@media (max-width: 599px) { .topo .redes { display: none; } }
 
 /* no celular estreito, o logo já leva às traduções */
 @media (max-width: 480px) { .topo .nav-traducoes { display: none; } }
